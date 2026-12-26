@@ -1,0 +1,23 @@
+// Generated file, DON'T EDIT IT
+package "2pmb9vfnnt-del/moonfileseq"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn parse_name(String) -> NumberedName?
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub struct NumberedName {
+  prefix : String
+  digits : String
+  suffix : String
+}
+
+// Type aliases
+
+// Traits

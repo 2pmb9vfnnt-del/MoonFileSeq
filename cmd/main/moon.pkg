@@ -1,0 +1,5 @@
+import {
+  "2pmb9vfnnt-del/moonfileseq" @seq,
+}
+
+pkgtype(kind: "executable")
